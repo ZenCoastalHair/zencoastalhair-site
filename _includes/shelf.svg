@@ -1,0 +1,27 @@
+<svg class="art" viewBox="0 0 520 360" role="img" aria-label="A shelf of hair care bottles beside a scallop shell on sand">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3dcd7"/><stop offset="1" stop-color="#ead2cc"/></linearGradient>
+    <linearGradient id="sandg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dcc8b1"/><stop offset="1" stop-color="#c9b297"/></linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".35" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="520" height="360" rx="22" fill="url(#sky)"/>
+  <path d="M0 268 C120 250 260 262 520 246 V338 a22 22 0 0 1-22 22 H22 a22 22 0 0 1-22-22Z" fill="url(#sandg)"/>
+  <rect x="58" y="200" width="404" height="16" rx="4" fill="#b98f78"/>
+  <rect x="58" y="214" width="404" height="8" rx="3" fill="#8f6a57" opacity=".6"/>
+  <rect x="88" y="104" width="54" height="96" rx="12" fill="#2f6f73"/><rect x="100" y="86" width="30" height="22" rx="4" fill="#24575a"/>
+  <rect x="88" y="104" width="54" height="96" rx="12" fill="url(#glass)"/><rect x="96" y="140" width="38" height="26" rx="3" fill="#f6ecea" opacity=".9"/>
+  <rect x="160" y="124" width="46" height="76" rx="10" fill="#e7b7ab"/><rect x="172" y="110" width="22" height="16" rx="3" fill="#c98f82"/>
+  <rect x="160" y="124" width="46" height="76" rx="10" fill="url(#glass)"/>
+  <rect x="224" y="70" width="40" height="130" rx="18" fill="#f6ecea"/><rect x="236" y="52" width="16" height="22" rx="3" fill="#b98f78"/><path d="M244 52 v-14 h18" stroke="#b98f78" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <rect x="224" y="70" width="40" height="130" rx="18" fill="url(#glass)"/>
+  <rect x="282" y="140" width="72" height="60" rx="12" fill="#d8c4ad"/><rect x="278" y="128" width="80" height="18" rx="6" fill="#b98f78"/>
+  <rect x="372" y="112" width="58" height="88" rx="8" fill="#c26a5a"/><rect x="384" y="98" width="34" height="18" rx="4" fill="#9c5244"/>
+  <rect x="372" y="112" width="58" height="88" rx="8" fill="url(#glass)"/>
+  <g transform="translate(360 270)">
+    <ellipse cx="40" cy="44" rx="56" ry="9" fill="#8f6a57" opacity=".25"/>
+    <path d="M40 44 C-6 40 -10 0 10 -14 C22 -22 58 -22 70 -14 C90 0 86 40 40 44Z" fill="#f6e7e2"/>
+    <g stroke="#d9bdb4" stroke-width="3" fill="none"><path d="M40 42 L20 -12"/><path d="M40 42 L32 -18"/><path d="M40 42 L48 -18"/><path d="M40 42 L60 -12"/><path d="M40 42 L8 2"/><path d="M40 42 L72 2"/></g>
+    <path d="M28 44 h24 l-4 10 h-16Z" fill="#ead2cc"/>
+  </g>
+  <circle cx="96" cy="300" r="5" fill="#fff" opacity=".6"/><circle cx="140" cy="318" r="3" fill="#fff" opacity=".5"/>
+</svg>
