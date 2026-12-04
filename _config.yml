@@ -1,0 +1,29 @@
+title: ZenCoastalHair
+description: Lived-in color, blonding, balayage, gray coverage, and custom haircuts in Honolulu.
+url: "https://www.zencoastalhair.co"
+
+# Business details used across the site
+address: "3660 Waialae Ave, Ste 108, Honolulu, HI 96816"
+phone_display: "(707) 299-7766"
+phone_link: "+17072997766"
+
+# TODO: replace with your Square Appointments booking link
+# (Square Dashboard > Appointments > Online booking). Until then, Book buttons
+# point to the current Square site, which stops working once the domain moves.
+book_url: "https://www.zencoastalhair.co/"
+
+# TODO: confirm which Instagram handle is correct, then fill it in (no @).
+instagram: ""
+
+# Amazon Associates tag added to every product link
+amazon_tag: "zencoastalhai-20"
+
+markdown: kramdown
+permalink: pretty
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - .ruby-version
+  - vendor
