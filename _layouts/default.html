@@ -13,10 +13,10 @@
 </head>
 <body>
 <header class="top">
-  <a class="logo" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+  <a class="logo" href="{{ site.home_url }}">{{ site.title }}</a>
   <nav aria-label="Main">
-    <a href="{{ '/' | relative_url }}#services"{% if page.url == '/' %} aria-current="page"{% endif %}>Services</a>
-    <a href="{{ '/shop/' | relative_url }}"{% if page.url == '/shop/' %} aria-current="page"{% endif %}>Shop</a>
+    <a href="{{ site.home_url }}">Home</a>
+    <a href="{{ '/shop/' | relative_url }}" aria-current="page">Shop</a>
     <a class="book" href="{{ site.book_url }}">Book</a>
   </nav>
 </header>
@@ -34,11 +34,3 @@
       {% if site.instagram != "" %}<p><a href="https://www.instagram.com/{{ site.instagram }}/">Instagram @{{ site.instagram }}</a></p>{% endif %}
     </div>
     <div>
-      <p>As an Amazon Associate I earn from qualifying purchases.</p>
-      <p>&copy; {{ site.time | date: "%Y" }} {{ site.title }}</p>
-    </div>
-  </div>
-</footer>
-{% if page.script %}<script src="{{ page.script | relative_url }}"></script>{% endif %}
-</body>
-</html>
