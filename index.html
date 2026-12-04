@@ -1,105 +1,15 @@
 ---
-layout: default
-description: Lived-in color, blonding, balayage, gray coverage, and custom haircuts by Zenia in Honolulu.
+layout: null
 ---
-<section class="band">
-  <div class="wrap hero">
-    <div>
-      <h1>Healthy, effortless hair</h1>
-      <p>Welcome to Zen Coastal Hair, where healthy, effortless hair is the priority. I specialize in lived-in color, blonding, balayage, gray coverage, and custom haircuts designed to fit your lifestyle.</p>
-      <div class="actions">
-        <a class="btn" href="{{ site.book_url }}">Book an appointment</a>
-        <a class="btn ghost" href="#services">See the service menu</a>
-      </div>
-    </div>
-    <svg class="art" viewBox="0 0 520 360" role="img" aria-label="A hand mirror and a scallop shell resting on sand">
-      <defs>
-        <linearGradient id="hs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2cdb6"/><stop offset="1" stop-color="#cdb69b"/></linearGradient>
-        <radialGradient id="hm" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#efe4e1"/></radialGradient>
-      </defs>
-      <rect width="520" height="360" rx="22" fill="url(#hs)"/>
-      <g fill="#fff" opacity=".35"><circle cx="60" cy="300" r="3"/><circle cx="460" cy="60" r="2.5"/><circle cx="420" cy="320" r="3"/><circle cx="110" cy="70" r="2"/><circle cx="300" cy="330" r="2"/></g>
-      <g transform="rotate(-18 220 140)">
-        <ellipse cx="226" cy="150" rx="88" ry="92" fill="#8f6a57" opacity=".18"/>
-        <ellipse cx="220" cy="140" rx="88" ry="92" fill="#c9a98a"/>
-        <ellipse cx="220" cy="140" rx="74" ry="78" fill="url(#hm)"/>
-        <rect x="208" y="228" width="24" height="118" rx="10" fill="#c9a98a"/>
-        <circle cx="220" cy="232" r="14" fill="#b98f78"/>
-      </g>
-      <g transform="translate(330 220)">
-        <ellipse cx="60" cy="84" rx="80" ry="12" fill="#8f6a57" opacity=".2"/>
-        <path d="M60 80 C-8 74 -14 14 16 -6 C34 -18 86 -18 104 -6 C134 14 128 74 60 80Z" fill="#f6e7e2"/>
-        <g stroke="#d9bdb4" stroke-width="4" fill="none"><path d="M60 76 L30 -2"/><path d="M60 76 L48 -12"/><path d="M60 76 L72 -12"/><path d="M60 76 L90 -2"/><path d="M60 76 L12 22"/><path d="M60 76 L108 22"/></g>
-        <path d="M42 80 h36 l-6 14 h-24Z" fill="#ead2cc"/>
-      </g>
-    </svg>
-  </div>
-</section>
-
-<section class="band alt sec" id="services">
-  <div class="narrow">
-    <h2>Service menu</h2>
-    <p class="lead">Prices marked with + can vary with hair length, thickness, and the time your look needs.</p>
-    <div class="menu">
-      {% for s in site.data.services.main %}
-      <div class="svc">
-        <h3>{{ s.name }}</h3>
-        <div class="meta"><div class="price">{{ s.price }}</div><div class="time">{{ s.time }}</div></div>
-        {% if s.text != "" %}<p>{{ s.text }}</p>{% endif %}
-      </div>
-      {% endfor %}
-    </div>
-    <h3 class="menu-h">Add-ons</h3>
-    <div class="menu">
-      {% for s in site.data.services.addons %}
-      <div class="svc">
-        <h3>{{ s.name }}</h3>
-        <div class="meta"><div class="price">{{ s.price }}</div><div class="time">{{ s.time }}</div></div>
-        {% if s.text != "" %}<p>{{ s.text }}</p>{% endif %}
-      </div>
-      {% endfor %}
-    </div>
-    <div class="actions"><a class="btn" href="{{ site.book_url }}">Book now</a></div>
-  </div>
-</section>
-
-<section class="band">
-  <div class="wrap two">
-    <div class="panel" id="about">
-      <h2>About me</h2>
-      <p>Hello! My name is Zenia, I have been in the hair industry for over 13+ years. I was trained through Aveda. I started my career at a prestigious, #1 Top-rated salon in the Napa Valley where I sharpened my skills.</p>
-      <p>My specialties include balayage, blonding and lived-in color as well as gray coverage and custom color techniques that fit your lifestyle and individual look. I am also skilled at various haircutting techniques and offer conditioning and smoothing treatments.</p>
-      <p>My top priority is to stay on top of the latest hair trends through education and also for my guests to have a relaxing experience and to leave my chair with beautiful, refreshed hair! I am always excited to meet new faces and build amazing relationships with you and your hair! I am also bilingual in both English and Spanish!</p>
-    </div>
-    <div class="panel" id="location">
-      <h2>Location</h2>
-      <p>{{ site.address }}</p>
-      <p><a href="tel:{{ site.phone_link }}">{{ site.phone_display }}</a></p>
-      <p><a href="https://www.google.com/maps/search/?api=1&query=3660+Waialae+Ave+Ste+108+Honolulu+HI+96816">Open in Google Maps</a></p>
-    </div>
-  </div>
-</section>
-
-<section class="band alt" id="policy">
-  <div class="narrow panel">
-    <h2>Cancellation policy</h2>
-    <p>Aloha valued client,</p>
-    <p>By booking an appointment, you agree to the following cancellation policy. I completely understand that life can get busy, and sometimes things come up unexpectedly. However, in order to provide the best service to everyone, I kindly ask that you respect my time and the time of others by adhering to the following cancellation policy:</p>
-    <ul class="policy">
-      <li><strong>42-Hour Notice:</strong> I ask that you notify me at least 42 hours in advance if you need to cancel or reschedule your appointment. This allows me the opportunity to offer the time slot to another client.</li>
-      <li><strong>Late Cancellations or No Shows:</strong> Cancellations made within less than 42 hours of your appointment, or failure to show up without notice, will result in a 50% charge of the scheduled service cost. This helps me cover the time and effort put into preparing for your appointment.</li>
-      <li><strong>Repeat Offenders:</strong> If cancellations or no-shows become a pattern, I may require a non-refundable deposit for future appointments to secure your spot.</li>
-    </ul>
-    <p>I truly appreciate your understanding and cooperation. My goal is to provide exceptional service to all my clients, and your punctuality helps me do that.</p>
-  </div>
-</section>
-
-<section class="band">
-  <div class="wrap cta">
-    <div>
-      <h2>Keep it fresh at home</h2>
-      <p>The products I use and recommend, all in one place.</p>
-    </div>
-    <a class="btn" href="{{ '/shop/' | relative_url }}">Shop my favorites</a>
-  </div>
-</section>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Shop My Favorites | ZenCoastalHair</title>
+<meta http-equiv="refresh" content="0; url={{ '/shop/' | relative_url }}">
+<link rel="canonical" href="{{ '/shop/' | relative_url }}">
+</head>
+<body>
+<p><a href="{{ '/shop/' | relative_url }}">Go to Shop My Favorites</a></p>
+</body>
+</html>
