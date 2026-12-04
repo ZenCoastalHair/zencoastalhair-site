@@ -6,6 +6,7 @@
 categories:
   - Blonde care
   - Skin care
+  - Makeup
 
 items:
   - cat: Blonde care
@@ -23,3 +24,8 @@ items:
     for: "For: uneven tone or texture, fine lines, and pores"
     note: "I use this for dewy, glowing skin."
     asin: "B074JCCQC6"
+  - cat: Makeup
+    name: "ICONIC LONDON Prep-Set-Glow Setting Spray"
+    for: "For: prepping skin, setting makeup, or a bare-face glow"
+    note: "A hydrating mist with a glowy finish. Vegan and cruelty-free."
+    asin: "B07HXD2XZZ"
