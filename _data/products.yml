@@ -1,60 +1,14 @@
 # Products on the Shop page.
-# asin: the 10-character code in the Amazon address after /dp/ (leave "" until you have it).
+# asin: the 10-character code in the Amazon address after /dp/.
 #       Your Associates tag is added automatically.
-# sample: true marks a placeholder card. Delete the sample lines once real products are in.
+# Only categories listed here show as filter buttons.
 
 categories:
-  - Color care
-  - Blonde care
-  - Smoothing & frizz
-  - Styling & tools
+  - Skin care
 
 items:
-  - cat: Color care
-    name: Color-safe shampoo
-    for: "For: color and gray coverage guests"
-    note: "Your pick and a line on why you love it goes here."
-    asin: ""
-    sample: true
-  - cat: Color care
-    name: Gloss refresher
-    for: "For: keeping tone fresh between visits"
-    note: "Your pick and a line on why you love it goes here."
-    asin: ""
-    sample: true
-  - cat: Blonde care
-    name: Purple shampoo
-    for: "For: my blondes and balayage guests"
-    note: "Your pick and a line on why you love it goes here."
-    asin: ""
-    sample: true
-  - cat: Blonde care
-    name: Bond-repair treatment
-    for: "For: lightened or stressed hair"
-    note: "Your pick and a line on why you love it goes here."
-    asin: ""
-    sample: true
-  - cat: Smoothing & frizz
-    name: Sulfate-free shampoo
-    for: "For: after a Sephira treatment"
-    note: "Your pick and a line on why you love it goes here."
-    asin: ""
-    sample: true
-  - cat: Smoothing & frizz
-    name: Leave-in conditioner
-    for: "For: humidity and frizz"
-    note: "Your pick and a line on why you love it goes here."
-    asin: ""
-    sample: true
-  - cat: Styling & tools
-    name: Heat protectant
-    for: "For: anyone who blow-dries or irons"
-    note: "Your pick and a line on why you love it goes here."
-    asin: ""
-    sample: true
-  - cat: Styling & tools
-    name: Detangling brush
-    for: "For: every hair type"
-    note: "Your pick and a line on why you love it goes here."
-    asin: ""
-    sample: true
+  - cat: Skin care
+    name: "FRØYA Organics Complete System for Mature Skin"
+    for: "For: mature skin"
+    note: "A 4-step set: face scrub, day balm, night balm, and eye balm, made with rosehip, calendula, and sea buckthorn."
+    asin: "B0GFHZTHP3"
