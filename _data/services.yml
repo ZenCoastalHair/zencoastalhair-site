@@ -1,0 +1,56 @@
+# Your service menu. Edit prices, times, or text here and the homepage updates.
+main:
+  - name: Shampoo Style
+    price: "$75.00+"
+    time: "45 mins+"
+    text: "Enjoy a relaxing shampoo followed by a professional blow-dry and style. This service leaves your hair clean, smooth, and beautifully styled using professional products and tools tailored to your hair type and desired look. No Up-Do service."
+  - name: Womans Haircut
+    price: "$85.00+"
+    time: "1 hr+"
+    text: ""
+  - name: Root Touchup
+    price: "$110.00+"
+    time: "1 hr 30 mins+"
+    text: "Single process root color perfect for maintaining your current color and covering new growth. This service refreshes the roots only (about 1–2 inches of regrowth) so your color stays seamless and polished between full color appointments. Best for grey coverage or maintaining your existing shade. Does not include highlighting services. Recommended every 4–6 weeks to keep your color looking fresh."
+  - name: All Over Color
+    price: "$150.00+"
+    time: "1 hr 30 mins+"
+    text: "A single color applied from roots to ends for a fresh, even tone. Ideal for gray coverage, refreshing faded color, or deepening your current shade. Does not include lightening services."
+  - name: Partial Highlight
+    price: "$200.00+"
+    time: "2 hrs+"
+    text: "A partial highlight focuses on brightening the top, sides, and around the face while leaving the underneath natural. This service adds dimension and lightness where it’s most visible and is perfect for maintaining highlights or creating a soft, sun-kissed look. Includes a customized toner for a seamless finish."
+  - name: Full Highlight
+    price: "$280.00+"
+    time: "2 hrs 30 mins+"
+    text: "Lightening services placed throughout the entire head to create brightness and dimension. Ideal for guests wanting a lighter overall look or maintaining full highlights. Includes customized toner for a seamless finish."
+  - name: Balayage
+    price: "$300.00+"
+    time: "3 hrs"
+    text: "Balayage is a technique that creates soft, natural-looking dimension and brightness throughout the hair. This service is designed for a lived-in, low-maintenance result with a seamless blend and softer regrowth. Includes a customized toner to refine the final tone."
+  - name: Sephira Mineral Treatment
+    price: "$250.00+"
+    time: "1 hr 30 mins"
+    text: "A professional smoothing treatment infused with natural Dead Sea minerals that helps reduce frizz, soften texture, and improve manageability. This treatment strengthens and nourishes the hair while adding shine and smoothness, making daily styling easier and helping hair look healthier and more polished. Results leave hair feeling silky, hydrated, and more manageable for 3 - 6 months."
+
+addons:
+  - name: Money Piece Foils
+    price: "$40.00"
+    time: "30 mins"
+    text: "A focused lightening service of 6-8 foils around the hairline to enhance brightness and dimension. Perfect for refreshing your look. (is not a partial or full highlight)"
+  - name: Toner/ Gloss
+    price: "$40.00"
+    time: "15 mins"
+    text: "A toner or gloss is the perfect finishing touch to any color or haircut service. This add-on enhances shine, refreshes faded color, and refines the tone of your hair by neutralizing unwanted warmth or adding richness and depth. It helps your color look more polished, vibrant, and healthy."
+  - name: Root Smudge
+    price: "$40.00"
+    time: "20 mins"
+    text: "A root smudge is applied at the root of the hair to softly blend your natural root into highlights or lightened hair. This technique creates a seamless, lived-in look with a softer grow-out and helps eliminate harsh lines for a more natural, low-maintenance finish."
+  - name: Extra Length & Thickness
+    price: "$30.00"
+    time: "30 mins"
+    text: "For guests with longer or thicker hair that requires additional time, product, and attention. This ensures your service is completed with the detail and care needed for the best results."
+  - name: Moisture Mask
+    price: "$30.00"
+    time: "5 mins"
+    text: "A deeply nourishing moisture mask designed to restore hydration & softness, to dry or stressed hair. This treatment helps replenish lost moisture, smooth the cuticle, and improve manageability, leaving hair feeling silky, healthy, and refreshed. Perfect to add onto any color or haircut service for an extra boost of hydration."
