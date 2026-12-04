@@ -1,0 +1,56 @@
+---
+layout: default
+title: Shop My Favorites
+permalink: /shop/
+description: The hair care products Zenia of Zen Coastal Hair uses and recommends, available on Amazon.
+script: /assets/js/shop.js
+---
+<section class="band">
+  <div class="wrap hero">
+    <div>
+      <h1>Shop my favorites</h1>
+      <p>These are the products I reach for behind the chair and recommend to my guests, so your color, cut, and condition stay fresh between appointments.</p>
+      <p>Not sure what's right for your hair? Ask me at your next visit.</p>
+      <p class="disc">As an Amazon Associate I earn from qualifying purchases. It never changes your price, and I only list what I'd use myself.</p>
+    </div>
+    {% include shelf.svg %}
+  </div>
+</section>
+
+<section class="band alt sec" id="shop">
+  <div class="wrap">
+    <h2>What I recommend</h2>
+    {% assign samples = site.data.products.items | where: "sample", true %}
+    {% if samples.size > 0 %}<p class="sample">Sample cards for layout; real picks coming soon.</p>{% endif %}
+    <div class="chips" id="chips" role="group" aria-label="Filter by category">
+      <button type="button" class="chip" data-c="All" aria-pressed="true">All</button>
+      {% for c in site.data.products.categories %}<button type="button" class="chip" data-c="{{ c | escape }}" aria-pressed="false">{{ c }}</button>
+      {% endfor %}
+    </div>
+    <div class="grid" id="grid" aria-live="polite">
+      {% for p in site.data.products.items %}
+      <article class="card" data-c="{{ p.cat | escape }}">
+        <span class="cat">{{ p.cat }}</span>
+        <h3>{{ p.name }}</h3>
+        {% if p.for and p.for != "" %}<p class="for">{{ p.for }}</p>{% endif %}
+        <p class="note">{{ p.note }}</p>
+        {% if p.asin and p.asin != "" %}
+        <a class="buy" href="https://www.amazon.com/dp/{{ p.asin | strip | url_encode }}?tag={{ site.amazon_tag }}" target="_blank" rel="sponsored nofollow noopener">Buy on Amazon</a>
+        {% else %}
+        <span class="soon">Link coming soon</span>
+        {% endif %}
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap cta">
+    <div>
+      <h2>The best product is a great appointment</h2>
+      <p>Lived-in color, blonding, balayage, gray coverage, and custom cuts in Honolulu.</p>
+    </div>
+    <a class="btn" href="{{ site.book_url }}">Book with Zen</a>
+  </div>
+</section>
