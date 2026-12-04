@@ -1,15 +1,17 @@
 title: ZenCoastalHair
 description: Lived-in color, blonding, balayage, gray coverage, and custom haircuts in Honolulu.
-url: "https://www.zencoastalhair.co"
 
 # Business details used across the site
 address: "3660 Waialae Ave, Ste 108, Honolulu, HI 96816"
 phone_display: "(707) 299-7766"
 phone_link: "+17072997766"
 
+# Your main website (Square). Home and logo links go here.
+home_url: "https://www.zencoastalhair.co/"
+
 # TODO: replace with your Square Appointments booking link
 # (Square Dashboard > Appointments > Online booking). Until then, Book buttons
-# point to the current Square site, which stops working once the domain moves.
+# point to the main Square site.
 book_url: "https://www.zencoastalhair.co/"
 
 # TODO: confirm which Instagram handle is correct, then fill it in (no @).
