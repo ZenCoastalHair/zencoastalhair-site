@@ -4,9 +4,15 @@
 # Only categories listed here show as filter buttons.
 
 categories:
+  - Blonde care
   - Skin care
 
 items:
+  - cat: Blonde care
+    name: "Redken Blondage Express Anti-Brass Mask"
+    for: "For: blonde and highlighted hair"
+    note: "A purple mask that cools brassy, yellow tones in about 5 minutes."
+    asin: "B07VVRVTX2"
   - cat: Skin care
     name: "FRØYA Organics Complete System for Mature Skin"
     for: "For: mature skin"
